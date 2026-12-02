@@ -4,7 +4,6 @@ layout: post
 title: Decision Trees, Bagging, RF and Boosting
 lecture: S4-L23-DT-Ensemble-Boosting
 lectureVersion: current
-extraContent: S4-DT-Ensemble
 morenotes: <a href="https://github.com/qiyanjun/2026Fall-UVA-CS-MachineLearningDeep/blob/main/Lectures/S4-DecisionTree-example.pdf" target="_blank">Decision Tree worked example</a> + <a href="https://github.com/qiyanjun/2026Fall-UVA-CS-MachineLearningDeep/blob/main/Lectures/S4-DecisionTree.pdf" target="_blank">Previous deck (S4-DecisionTree)</a>
 notes: 'Daumé III (2017), <a href="http://ciml.info/dl/v0_99/ciml-v0_99-all.pdf" target="_blank">A Course in Machine Learning, Ch. 1: Decision Trees</a> · Olah (2015), <a href="https://colah.github.io/posts/2015-09-Visual-Information/" target="_blank">Visual Information Theory</a> · Freund & Schapire (1997), <a href="https://www.face-rec.org/algorithms/Boosting-Ensemble/decision-theoretic_generalization.pdf" target="_blank">A Decision-Theoretic Generalization of On-Line Learning and an Application to Boosting</a> · Chen & Guestrin (2016), <a href="https://arxiv.org/abs/1603.02754" target="_blank">XGBoost: A Scalable Tree Boosting System</a>'
 notebooks: '<a href="https://github.com/dmlc/xgboost" target="_blank">XGBoost library (dmlc/xgboost on GitHub)</a>'
