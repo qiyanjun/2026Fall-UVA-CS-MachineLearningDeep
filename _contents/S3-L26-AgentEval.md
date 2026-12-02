@@ -7,6 +7,7 @@ extra: true
 lectureVersion: current
 extraContent:
 notes: 'Zheng et al. (2023), <a href="https://arxiv.org/abs/2306.05685" target="_blank">Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena</a> · Willison (2023), <a href="https://simonwillison.net/2023/Apr/14/worst-that-can-happen/" target="_blank">Prompt Injection: What''s the Worst That Can Happen?</a>'
+notebooks: '<a href="https://colab.research.google.com/github/qiyanjun/2026Fall-UVA-CS-MachineLearningDeep/blob/main/notebook/L22b-Eval-Safety-notebook-error-bars-for-llm-evals-solutions.ipynb" target="_blank">notebook/L22b-Eval-Safety-notebook-error-bars-for-llm-evals-solutions.ipynb</a>'
 video:
 categories: LLM/Agents
 tags:
