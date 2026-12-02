@@ -6,6 +6,7 @@ lecture: S3-L17-deepNNtext-seq2seq
 lectureVersion: current
 video: 
 notes: 'Sutskever et al. (2014), <a href="https://arxiv.org/abs/1409.3215" target="_blank">Sequence to Sequence Learning with Neural Networks</a> · Bahdanau et al. (2014), <a href="https://arxiv.org/abs/1409.0473" target="_blank">Neural Machine Translation by Jointly Learning to Align and Translate</a> · Alammar (2018), <a href="https://jalammar.github.io/visualizing-neural-machine-translation-mechanics-of-seq2seq-models-with-attention/" target="_blank">Visualizing a Neural Machine Translation Model</a>'
+notebooks: '<a href="https://colab.research.google.com/github/qiyanjun/2026Fall-UVA-CS-MachineLearningDeep/blob/main/notebook/L17-Seq2SeqAttention-notebook-reversal-with-attention-solutions.ipynb" target="_blank">notebook/L17-Seq2SeqAttention-notebook-reversal-with-attention-solutions.ipynb</a>'
 categories: 1D (Text)
 tags:
 - Nonlinear

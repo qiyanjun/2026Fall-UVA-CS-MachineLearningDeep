@@ -7,7 +7,7 @@ lectureVersion: current
 extraContent:
 notes: 'Wei et al. (2022), <a href="https://arxiv.org/abs/2201.11903" target="_blank">Chain-of-Thought Prompting Elicits Reasoning in Large Language Models</a> · Lewis et al. (2020), <a href="https://arxiv.org/abs/2005.11401" target="_blank">Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks</a>'
 morenotes: '<a href="https://arxiv.org/abs/2203.11171" target="_blank">Wang et al. (2023), Self-Consistency</a> + <a href="https://arxiv.org/abs/2408.03314" target="_blank">Snell et al. (2025), Scaling Test-Time Compute Optimally</a> + <a href="https://arxiv.org/abs/2501.19393" target="_blank">Muennighoff et al. (2025), s1: Simple Test-Time Scaling</a> + <a href="https://arxiv.org/abs/2307.03172" target="_blank">Liu et al. (2024), Lost in the Middle</a> + <a href="https://arxiv.org/abs/2309.15217" target="_blank">Es et al. (2024), RAGAS</a> + <a href="https://github.com/langchain-ai/rag-from-scratch" target="_blank">RAG from scratch (code)</a>'
-notebooks: '<a href="https://colab.research.google.com/github/qiyanjun/2026Fall-UVA-CS-MachineLearningDeep/blob/main/notebook/L21-PromptRAG-notebook-prompting-retrieval-rag.ipynb" target="_blank">notebook/L21-PromptRAG-notebook-prompting-retrieval-rag.ipynb</a>'
+notebooks: '<a href="https://colab.research.google.com/github/qiyanjun/2026Fall-UVA-CS-MachineLearningDeep/blob/main/notebook/L21-PromptRAG-notebook-prompting-retrieval-rag-solutions.ipynb" target="_blank">notebook/L21-PromptRAG-notebook-prompting-retrieval-rag-solutions.ipynb</a>'
 video:
 categories: LLM/Agents
 tags:
