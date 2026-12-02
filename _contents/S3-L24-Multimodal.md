@@ -6,6 +6,7 @@ lecture: S3-L22-Multimodal-VLM
 lectureVersion: current
 extraContent:
 notes: 'Radford et al. (2021), <a href="https://arxiv.org/abs/2103.00020" target="_blank">Learning Transferable Visual Models From Natural Language Supervision</a> · Dosovitskiy et al. (2021), <a href="https://arxiv.org/abs/2010.11929" target="_blank">An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale</a> · Liu et al. (2023), <a href="https://arxiv.org/abs/2304.08485" target="_blank">Visual Instruction Tuning</a>'
+notebooks: '<a href="https://colab.research.google.com/github/qiyanjun/2026Fall-UVA-CS-MachineLearningDeep/blob/main/notebook/L22-Multimodal-notebook-vit-clip-vlm-tokens.ipynb" target="_blank">notebook/L22-Multimodal-notebook-vit-clip-vlm-tokens.ipynb</a> · <a href="https://colab.research.google.com/github/qiyanjun/2026Fall-UVA-CS-MachineLearningDeep/blob/main/notebook/L22-Multimodal-notebook-diffusion-ddpm-guidance.ipynb" target="_blank">notebook/L22-Multimodal-notebook-diffusion-ddpm-guidance.ipynb</a> · <a href="https://colab.research.google.com/github/qiyanjun/2026Fall-UVA-CS-MachineLearningDeep/blob/main/notebook/L22-Multimodal-notebook-audio-tokens-codecs.ipynb" target="_blank">notebook/L22-Multimodal-notebook-audio-tokens-codecs.ipynb</a> · <a href="https://colab.research.google.com/github/qiyanjun/2026Fall-UVA-CS-MachineLearningDeep/blob/main/notebook/L22-Multimodal-notebook-world-models-actions.ipynb" target="_blank">notebook/L22-Multimodal-notebook-world-models-actions.ipynb</a>'
 video:
 categories: LLM/Agents
 tags:
