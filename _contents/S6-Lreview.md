@@ -3,7 +3,7 @@ LOrder: 540
 layout: post
 exam: true
 title: Final Review
-lecture: S6-review
+lecture: S6-Review-2026Fall
 lectureVersion: current
 extraContent:   
 notes: <a href="https://github.com/qiyanjun/2026Fall-UVA-CS-MachineLearningDeep/blob/main/Reviews/26F-Quiz-Practice-final-accumulative.pdf">Quiz Practice (cumulative)</a> + <a href="https://github.com/afshinea/stanford-cs-229-machine-learning/tree/master/en">[ML Cheatsheets]</a>
