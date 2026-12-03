@@ -14,8 +14,7 @@ desc: "Important Announcements for 2026 Fall UVa CS -ML-Undergraduate"
 - We share a few code examples showcasing course lecture contents in code, please check out [Here](https://github.com/qiyanjun/2026Fall-UVA-CS-MachineLearningDeep/tree/main/notebook)
 - Please slack DM TAs or me for any questions or concerns. (we are super slow in emails and much faster with Slack DMs!)  
 - For sick day reschedule (with doctor note) and SDAC issues, please email to: yanjun@virginia.edu 
-- I have included all past quiz and their answers in ([Quiz Review](https://qiyanjun.github.io/2026Fall-UVA-CS-MachineLearningDeep//Reviews/review-quizzes-2025.pdf)) 
-- I have included all past reviews on course readings in ([Review Content](https://qiyanjun.github.io/2026Fall-UVA-CS-MachineLearningDeep//Reviews/review-student-questions-2025.pdf)) + ([Review-QA](https://qiyanjun.github.io/2026Fall-UVA-CS-MachineLearningDeep//Reviews/review-sessions-2025.pdf)))
+- I have included all past quiz questions and their answers in [Quiz Practice (cumulative)](https://qiyanjun.github.io/2026Fall-UVA-CS-MachineLearningDeep//Reviews/26F-Quiz-Practice-final-accumulative.pdf)
 
 
 # 2026 Fall Course Announcement: 
@@ -75,10 +74,7 @@ Dear students:
 
 -  You can treat Q14 / Q15 as study guides...
 
-- We have prepared three review documents to help you prepare for final exam: 
-  + all past quiz and their answers in [Quiz Review](https://qiyanjun.github.io/2026Fall-UVA-CS-MachineLearningDeep//Reviews/review-quizzes-2025.pdf)) 
-  + all past reviews on course readings in ([Review Content](https://qiyanjun.github.io/2026Fall-UVA-CS-MachineLearningDeep//Reviews/review-sessions-2025.pdf)) 
-  + summary of all past your weekly questions ([Review-QA](https://qiyanjun.github.io/2026Fall-UVA-CS-MachineLearningDeep//Reviews/review-student-questions-2025.pdf))
+- To help you prepare for the final exam, all past quiz questions and their answers are in [Quiz Practice (cumulative)](https://qiyanjun.github.io/2026Fall-UVA-CS-MachineLearningDeep//Reviews/26F-Quiz-Practice-final-accumulative.pdf)
 
 - I have also uploaded the wonderful lecture on RL gym from TA Kefan at [Here](https://qiyanjun.github.io/2026Fall-UVA-CS-MachineLearningDeep//contents/S3-L16a-RLtool/) 
 
@@ -184,7 +180,6 @@ For course project:
 
 
 #### course website also have slide decks on
-- [Keras](https://qiyanjun.github.io/2026Fall-UVA-CS-MachineLearningDeep//Lectures/S3-L0nouse-Keras.pdf)
 - [PyTorch](https://qiyanjun.github.io/2026Fall-UVA-CS-MachineLearningDeep//Lectures/S3-L0-pytorch.pdf)
 - Huggingface: [slide deck huggingface](https://qiyanjun.github.io/2026Fall-UVA-CS-MachineLearningDeep//contents/S2-L05-hugginface/)
 
@@ -227,7 +222,7 @@ If you struggle with HW1, please contact TA ASAP
 Grades will be released by next Tuesday class time
 We have posted its guide from TA in Canvas 
 
-- Here is the review of Q4 and recent QA on L5-L8 [Review-Part2](https://qiyanjun.github.io/2026Fall-UVA-CS-MachineLearningDeep//Reviews/review-sessions-2025.pdf)
+- Here is the review of Q4 and recent QA on L5-L8 [Review-Part2](https://qiyanjun.github.io/2026Fall-UVA-CS-MachineLearningDeep//Reviews/26F-Quiz-Practice-final-accumulative.pdf)
 
 
 
@@ -252,7 +247,7 @@ This week please cover the following two sessions / Quiz 5 will cover these topi
 
 1. Included all past quiz and their answers in 
 
-https://qiyanjun.github.io/2026Fall-UVA-CS-MachineLearningDeep//Reviews/review-sessions-2025.pdf 
+https://qiyanjun.github.io/2026Fall-UVA-CS-MachineLearningDeep//Reviews/26F-Quiz-Practice-final-accumulative.pdf 
 
 2. This week's reading includes the following two: 
 
