@@ -6,6 +6,7 @@ lecture:
 lectureVersion: current
 extraContent:
 notes: 'Yao et al. (2022), <a href="https://arxiv.org/abs/2210.03629" target="_blank">ReAct: Synergizing Reasoning and Acting in Language Models</a> · Weng (2023), <a href="https://lilianweng.github.io/posts/2023-06-23-agent/" target="_blank">LLM Powered Autonomous Agents</a>'
+notebooks: '<a href="https://colab.research.google.com/github/qiyanjun/2026Fall-UVA-CS-MachineLearningDeep/blob/main/notebook/L21a-Agents-notebook-react-loop-solutions.ipynb" target="_blank">notebook/L21a-Agents-notebook-react-loop-solutions.ipynb</a> · <a href="https://colab.research.google.com/github/qiyanjun/2026Fall-UVA-CS-MachineLearningDeep/blob/main/notebook/L22b-Eval-Safety-notebook-error-bars-for-llm-evals-solutions.ipynb" target="_blank">notebook/L22b-Eval-Safety-notebook-error-bars-for-llm-evals-solutions.ipynb</a>'
 video:
 extra: true
 categories: LLM/Agents
