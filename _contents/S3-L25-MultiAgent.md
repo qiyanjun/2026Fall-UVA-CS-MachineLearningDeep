@@ -7,6 +7,7 @@ extra: true
 lectureVersion: current
 extraContent:
 notes: 'Du et al. (2023), <a href="https://arxiv.org/abs/2305.14325" target="_blank">Improving Factuality and Reasoning in Language Models through Multiagent Debate</a>'
+notebooks: '<a href="https://colab.research.google.com/github/qiyanjun/2026Fall-UVA-CS-MachineLearningDeep/blob/main/notebook/L21a-Agents-notebook-react-loop-solutions.ipynb" target="_blank">notebook/L21a-Agents-notebook-react-loop-solutions.ipynb</a>'
 video:
 categories: LLM/Agents
 tags:
